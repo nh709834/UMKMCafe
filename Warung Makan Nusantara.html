@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Makan Rasa Nusantara</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#fafafa;color:#333}
+
+/* HERO */
+header{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9') center/cover;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;
+}
+
+header h1{font-size:2.7rem;margin-bottom:10px}
+header p{margin-bottom:20px;font-size:1.1rem}
+
+.btn{
+  background:#ff5722;color:#fff;padding:14px 22px;border-radius:8px;text-decoration:none;
+  font-weight:600;transition:.3s
+}
+.btn:hover{background:#e64a19}
+
+.cta-text{
+  margin-top:15px;font-size:1rem;font-style:italic;color:#ffd9c7
+}
+
+section{padding:60px 20px;max-width:1100px;margin:auto}
+h2{text-align:center;margin-bottom:25px;color:#ff5722}
+
+.card{
+  background:#fff;padding:30px;border-radius:15px;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  margin-bottom:25px;
+}
+
+/* MENU */
+.menu{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px
+}
+
+.item{
+  background:#fff;border-radius:12px;overflow:hidden;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+  transition:.3s
+}
+
+.item:hover{transform:translateY(-8px) scale(1.03)}
+
+.item img{width:100%;height:160px;object-fit:cover}
+.item h3{padding:10px}
+.desc{padding:0 10px;font-size:13px;color:#666}
+.price{padding:10px;color:#ff5722;font-weight:600}
+
+.order-box{
+  margin-top:10px;padding:10px
+}
+
+.order-box select, .order-box input{
+  width:100%;padding:8px;margin:5px 0;border-radius:6px;border:1px solid #ccc
+}
+
+.order-btn{
+  display:block;text-align:center;margin-top:10px;padding:10px;
+  background:#25D366;color:#fff;text-decoration:none;border-radius:8px
+}
+
+/* TESTIMONI */
+.review-wrapper{overflow:hidden}
+.review-container{display:flex;gap:20px;animation:scroll 25s linear infinite}
+.review{min-width:250px;background:#fff;padding:15px;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,.1)}
+
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* WA */
+.wa{
+  position:fixed;bottom:20px;right:20px;
+  background:#25D366;color:#fff;padding:15px;border-radius:50%;
+  text-decoration:none;font-size:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,.3);
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.1)}100%{transform:scale(1)}}
+
+iframe{width:100%;height:260px;border:none;border-radius:12px}
+footer{text-align:center;padding:20px;background:#ff5722;color:#fff}
+</style></head>
+<body><header>
+  <h1>Warung Makan Rasa Nusantara</h1>
+  <p>Lagi lapar? Tenang... kami siap manjakan lidahmu 🤤</p>
+  <a href="#menu" class="btn">Lihat Menu</a>
+  <div class="cta-text">Dijamin bikin nagih dari suapan pertama!</div>
+</header><section class="card">
+  <h2>Tentang Kami</h2>
+  <p>Kami menghadirkan berbagai masakan khas Indonesia dengan rasa autentik, harga ramah, dan pelayanan cepat.</p>
+</section><section class="card" id="menu">
+  <h2>Menu Andalan</h2>
+  <div class="menu"><div class="item">
+  <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+  <h3>Nasi Goreng Spesial</h3>
+  <p class="desc">Gurih, pedas, dan bikin nagih</p>
+  <div class="price">Rp20.000</div>
+  <div class="order-box">
+    <select><option>No Meja</option><option>1</option><option>2</option><option>3</option></select>
+    <input type="number" placeholder="Jumlah porsi">
+    <a href="https://wa.me/6281234567890" class="order-btn">Pesan</a>
+  </div>
+</div>
+
+<div class="item">
+  <img src="https://images.unsplash.com/photo-1552611052-33e04de081de">
+  <h3>Mie Goreng Jawa</h3>
+  <p class="desc">Lezat dengan bumbu khas</p>
+  <div class="price">Rp18.000</div>
+  <div class="order-box">
+    <select><option>No Meja</option><option>1</option><option>2</option><option>3</option></select>
+    <input type="number" placeholder="Jumlah porsi">
+    <a href="https://wa.me/6281234567890" class="order-btn">Pesan</a>
+  </div>
+</div>
+
+<div class="item">
+  <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92">
+  <h3>Ayam Geprek Crispy</h3>
+  <p class="desc">Pedas nampol!</p>
+  <div class="price">Rp22.000</div>
+  <div class="order-box">
+    <select><option>No Meja</option><option>1</option><option>2</option><option>3</option></select>
+    <input type="number" placeholder="Jumlah porsi">
+    <a href="https://wa.me/6281234567890" class="order-btn">Pesan</a>
+  </div>
+</div>
+
+  </div>
+</section><section class="card">
+  <h2>Testimoni</h2>
+  <div class="review-wrapper">
+    <div class="review-container">
+      <div class="review">Andi ⭐⭐⭐⭐⭐<br>Enak banget!</div>
+      <div class="review">Sari ⭐⭐⭐⭐<br>Porsi banyak</div>
+      <div class="review">Budi ⭐⭐⭐⭐⭐<br>Langganan!</div>
+      <div class="review">Andi ⭐⭐⭐⭐⭐<br>Enak banget!</div>
+    </div>
+  </div>
+</section><section class="card">
+  <h2>Lokasi</h2>
+  <iframe src="https://maps.google.com/maps?q=Makassar&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section><a href="https://wa.me/6281234567890" class="wa">💬</a>
+
+<footer>
+  <p>© 2026 Warung Makan Rasa Nusantara</p>
+</footer></body>
+</html>
